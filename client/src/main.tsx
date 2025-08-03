@@ -1,0 +1,21 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import { CssBaseline, ThemeProvider } from '@mui/material';
+import { CopilotKit } from '@copilotkit/react-core';
+import App from './App';
+import theme from './theme';
+import './index.css';
+
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <ThemeProvider theme={theme}>
+        <CssBaseline />
+        <CopilotKit publicApiKey='ck_pub_e5e86c7a2e43b9969174d13fc684f241'>
+          <App />
+        </CopilotKit>
+      </ThemeProvider>
+    </BrowserRouter>
+  </React.StrictMode>,
+);
